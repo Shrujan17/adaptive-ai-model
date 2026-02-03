@@ -1,0 +1,6 @@
+flask
+gunicorn
+numpy
+PyPDF2
+python-docx
+openai
